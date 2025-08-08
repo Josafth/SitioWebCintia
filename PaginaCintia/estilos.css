@@ -1,0 +1,64 @@
+/* estilos.css */
+
+/* Selectores requeridos: tipo, clase, ID, descendente */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f5f5f5;
+}
+
+h1 {
+  color: #333;
+}
+
+#principal {
+  max-width: 960px;
+  margin: auto;
+  padding: 20px;
+  background-color: white;
+}
+
+.menu {
+  background-color: #222;
+  overflow: hidden;
+}
+
+.menu a {
+  float: left;
+  display: block;
+  color: white;
+  padding: 14px 20px;
+  text-decoration: none;
+}
+
+.menu a:hover {
+  background-color: #575757;
+}
+
+/* Carrusel o galería básica */
+.carrusel {
+  display: flex;
+  overflow-x: auto;
+  gap: 20px; /* Espacio entre elementos */
+  padding: 10px;
+}
+
+.carrusel figure {
+  margin: 0;
+  text-align: center;
+}
+
+.carrusel img {
+  width: 250px; /* Ajusta el ancho */
+  height: auto;
+  border-radius: 8px;
+  display: block;
+  margin: auto;
+}
+
+.carrusel figcaption {
+  font-size: 14px;
+  color: #555;
+  margin-top: 5px;
+}
